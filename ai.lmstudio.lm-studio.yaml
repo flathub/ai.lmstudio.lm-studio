@@ -55,9 +55,9 @@ modules:
       - type: extra-data
         only-arches: [x86_64]
         filename: lmstudio.AppImage
-        url: https://installers.lmstudio.ai/linux/x64/0.4.31-1/LM-Studio-0.4.31-1-x64.AppImage
-        sha256: 0e8bfb78ed6c0d190ffeb857411d09af8066f287d91cff0437c86b741a946efb
-        size: 1108364928
+        url: https://installers.lmstudio.ai/linux/x64/0.4.32-3/LM-Studio-0.4.32-3-x64.AppImage
+        sha256: 9637162f336c59ed8d242c1eee46bcd22695b9c82540c4d4eefd39e9b17e04a5
+        size: 1145582426
         x-checker-data:
           type: rotating-url
           url: https://lmstudio.ai/download/latest/linux/x64?format=AppImage
@@ -65,9 +65,9 @@ modules:
       - type: extra-data
         only-arches: [aarch64]
         filename: lmstudio.AppImage
-        url: https://installers.lmstudio.ai/linux/arm64/0.4.31-1/LM-Studio-0.4.31-1-arm64.AppImage
-        sha256: 34d50e2184319cc50beed814d76908a2e93600483ca6d284614ee734731f6864
-        size: 1356814366
+        url: https://installers.lmstudio.ai/linux/arm64/0.4.32-3/LM-Studio-0.4.32-3-arm64.AppImage
+        sha256: 7878bfb8577b055fb9d4b83443f098f8065e6c75404e9369b3b858ec1ddd102f
+        size: 1364614676
         x-checker-data:
           type: rotating-url
           url: https://lmstudio.ai/download/latest/linux/arm64?format=AppImage
